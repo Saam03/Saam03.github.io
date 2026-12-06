@@ -46,8 +46,8 @@ window.PROFIL = {
       legende: { fr: "Porte Karamon, château de Nijō, Kyoto", en: "Karamon Gate, Nijō Castle, Kyoto" } },
     { src: "assets/img/thanjavur-temple",
       legende: { fr: "Temple de Brihadeeswarar, Thanjavur", en: "Brihadeeswarar Temple, Thanjavur" } },
-    { src: "assets/img/gopuram-nuit",
-      legende: { fr: "Un gopuram illuminé, en Inde", en: "A lit-up gopuram in India" } },
+    { src: "assets/img/gopuram-jour",
+      legende: { fr: "Un gopuram en Inde du Sud", en: "A gopuram in South India" } },
     { src: "assets/img/camp-nou", large: true,
       legende: { fr: "Camp Nou, Barça – Newcastle en Ligue des champions", en: "Camp Nou, Barça vs Newcastle in the Champions League" } }
   ],
