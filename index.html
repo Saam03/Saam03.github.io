@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&family=Kalam:wght@700&family=Zen+Kaku+Gothic+New:wght@900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=6">
+  <link rel="stylesheet" href="assets/style.css?v=8">
   <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -25,6 +25,7 @@
         <li><a href="#bagages" data-i18n="nav.skills">Compétences</a></li>
         <li><a href="#projets" data-i18n="nav.projects">Projets</a></li>
         <li><a href="#visas" data-i18n="nav.certs">Certifications</a></li>
+        <li><a href="#voyages" data-i18n="gal.title">Mes voyages</a></li>
         <li class="menu-only"><a href="#contact" data-i18n="nav.contact">Me contacter</a></li>
       </ul>
     </nav>
@@ -48,8 +49,8 @@
         <span class="jp" aria-hidden="true">データエンジニア</span>
         <div class="hello">
           <picture class="face">
-            <source srcset="assets/img/portrait.webp" type="image/webp">
-            <img src="assets/img/portrait.jpg" alt="Cyril Soupramaniane" width="800" height="960">
+            <source srcset="assets/img/portrait-detoure.webp" type="image/webp">
+            <img src="assets/img/portrait-detoure.png" alt="Cyril Soupramaniane" width="800" height="880">
           </picture>
           <p class="bubble"><span data-i18n="hero.hello">Bonjour, je suis</span> <span data-bind="prenom"></span> !</p>
         </div>
@@ -104,20 +105,18 @@
     <section class="section" id="carnet">
       <p class="sql reveal">-- SELECT * FROM profil;</p>
       <div class="section-head reveal"><span class="chap">01</span><h2 data-i18n="nav.about">Carnet de bord</h2></div>
-      <div class="journal reveal">
+      <div class="journal">
         <div class="journal-text" id="about"></div>
         <aside class="journal-side">
           <p class="hand" data-i18n="about.passions">Mes escales préférées</p>
           <ul class="stickers" id="passions"></ul>
         </aside>
       </div>
-      <h3 class="sub reveal" data-i18n="gal.title">Quelques escales en photos</h3>
-      <div class="gallery" id="gallery"></div>
     </section>
 
     <!-- ITINERAIRE -->
     <section class="section" id="itineraire">
-      <p class="sql reveal">-- SELECT * FROM parcours ORDER BY date;</p>
+      <p class="sql reveal">-- SELECT * FROM parcours ORDER BY date DESC;</p>
       <div class="section-head reveal"><span class="chap">02</span><h2 data-i18n="nav.journey">Itinéraire</h2></div>
       <p class="hand intro reveal" data-i18n="route.intro">Ma carrière, exécutée comme un pipeline : chaque escale est une étape réussie.</p>
       <ol class="route" id="route"></ol>
@@ -158,6 +157,14 @@
       </div>
     </section>
 
+    <!-- VOYAGES -->
+    <section class="section" id="voyages">
+      <p class="sql reveal">-- SELECT * FROM voyages WHERE type = 'loisir';</p>
+      <div class="section-head reveal"><span class="chap">06</span><h2 data-i18n="gal.title">Mes voyages</h2></div>
+      <p class="hand intro reveal" data-i18n="gal.note">Des photos prises pendant mes voyages perso, pour le plaisir.</p>
+      <div class="gallery" id="gallery"></div>
+    </section>
+
     <!-- CONTACT -->
     <section class="section contact reveal" id="contact">
       <div class="speed" aria-hidden="true"></div>
@@ -174,9 +181,9 @@
     <a href="#accueil" data-i18n="foot.top">Retour au départ ↑</a>
   </footer>
 
-  <script src="data/profil.js?v=6"></script>
-  <script src="data/projets.js?v=6"></script>
-  <script src="data/certifications.js?v=6"></script>
-  <script src="assets/main.js?v=6"></script>
+  <script src="data/profil.js?v=8"></script>
+  <script src="data/projets.js?v=8"></script>
+  <script src="data/certifications.js?v=8"></script>
+  <script src="assets/main.js?v=8"></script>
 </body>
 </html>

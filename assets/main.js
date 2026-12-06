@@ -12,7 +12,7 @@
       "t.pass": "Carte d'embarquement", "t.passenger": "Passager", "t.from": "Données brutes", "t.to": "Décisions",
       "t.flight": "Vol", "t.gate": "Porte", "t.seat": "Siège", "t.board": "Embarquement", "t.now": "Immédiat", "t.admit": "Embarquement prioritaire",
       "s.exp": "2024 → 2026", "s.dq": "Anomalies", "s.before": "avant", "s.after": "après", "s.dash": "pour la direction",
-      "about.passions": "Ce qui me plaît", "gal.title": "Quelques escales en photos", "gal.fav": "Ma préférée",
+      "about.passions": "Ce qui me plaît", "gal.title": "Mes voyages", "gal.fav": "Ma préférée", "gal.note": "Des photos prises pendant mes voyages perso, pour le plaisir.",
       "route.intro": "Ma carrière, exécutée comme un pipeline : chaque escale est une étape réussie.",
       "r.work": "Expérience", "r.edu": "Formation", "r.ok": "✓ succès", "r.q": "◷ en attente",
       "r.nextT": "Prochaine escale\u00a0: votre équipe", "r.nextP": "Diplômé et disponible immédiatement pour un CDI en Data Engineering.",
@@ -35,7 +35,7 @@
       "t.pass": "Boarding pass", "t.passenger": "Passenger", "t.from": "Raw data", "t.to": "Decisions",
       "t.flight": "Flight", "t.gate": "Gate", "t.seat": "Seat", "t.board": "Boarding", "t.now": "Now", "t.admit": "Priority boarding",
       "s.exp": "2024 → 2026", "s.dq": "Anomalies", "s.before": "before", "s.after": "after", "s.dash": "for leadership",
-      "about.passions": "What I enjoy", "gal.title": "A few stopovers in pictures", "gal.fav": "My favourite",
+      "about.passions": "What I enjoy", "gal.title": "My travels", "gal.fav": "My favourite", "gal.note": "Photos from my personal trips, taken for fun.",
       "route.intro": "My career, run like a pipeline: every stopover is a successful step.",
       "r.work": "Experience", "r.edu": "Education", "r.ok": "✓ success", "r.q": "◷ queued",
       "r.nextT": "Next stop: your team", "r.nextP": "Graduated and available now for a full-time Data Engineering role.",
@@ -128,27 +128,29 @@
       ...(P.formation || []).map(e => ({ ...e, kind: "edu" })),
       ...(P.experiences || []).map(e => ({ ...e, kind: "work" }))
     ].sort((a, b) => String(a.debut).localeCompare(String(b.debut)));
-    $("#route").innerHTML = '<span class="packet" aria-hidden="true"></span><span class="packet p2" aria-hidden="true"></span><span class="packet p3" aria-hidden="true"></span>' +
+    const nStops = stops.length;
+    stops.reverse();
+    $("#route").innerHTML = '<span class="packet" aria-hidden="true"></span><span class="packet p2" aria-hidden="true"></span><span class="packet p3" aria-hidden="true"></span>' + `
+      <li class="stop next reveal">
+        <span class="stop-code">???</span>
+        <div class="stop-card">
+          <div class="stop-meta"><span>${String(nStops + 1).padStart(2, "0")}</span><span class="kind">CDI</span><span class="run q">${esc(u("r.q"))}</span></div>
+          <h3>${esc(u("r.nextT"))}</h3>
+          <p>${esc(u("r.nextP"))}</p>
+        </div>
+      </li>` +
       stops.map((e, i) => `
       <li class="stop ${e.kind} reveal">
         <span class="stop-code">${esc(e.code || "")}</span>
         <div class="stop-card">
-          <div class="stop-meta"><span>${String(i + 1).padStart(2, "0")}</span><span class="kind">${esc(u(e.kind === "work" ? "r.work" : "r.edu"))}</span><span>${esc(t(e.periode))}</span><span class="run">${esc(u("r.ok"))}</span></div>
+          <div class="stop-meta"><span>${String(nStops - i).padStart(2, "0")}</span><span class="kind">${esc(u(e.kind === "work" ? "r.work" : "r.edu"))}</span><span>${esc(t(e.periode))}</span><span class="run">${esc(u("r.ok"))}</span></div>
           <h3>${esc(t(e.titre))}</h3>
           <div class="where">${esc(t(e.lieu))}</div>
           ${e.texte ? `<p>${esc(t(e.texte))}</p>` : ""}
           ${t(e.points)?.length ? `<ul class="points">${t(e.points).map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
           ${e.stack?.length ? `<ul class="tags">${e.stack.map(x => `<li>${esc(t(x))}</li>`).join("")}</ul>` : ""}
         </div>
-      </li>`).join("") + `
-      <li class="stop next reveal">
-        <span class="stop-code">???</span>
-        <div class="stop-card">
-          <div class="stop-meta"><span>${String(stops.length + 1).padStart(2, "0")}</span><span class="kind">CDI</span><span class="run q">${esc(u("r.q"))}</span></div>
-          <h3>${esc(u("r.nextT"))}</h3>
-          <p>${esc(u("r.nextP"))}</p>
-        </div>
-      </li>`;
+      </li>`).join("");
 
     /* Compétences */
     $("#skills").innerHTML = P.competences.map(g => `

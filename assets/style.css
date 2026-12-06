@@ -78,8 +78,8 @@ h2{font-family:var(--fd);font-weight:900;font-stretch:115%;font-size:clamp(30px,
 .panel-intro>*:not(.speed){position:relative;z-index:1}
 .jp{position:absolute!important;top:18px;right:14px;writing-mode:vertical-rl;font-family:var(--fj);font-weight:900;font-size:clamp(20px,2.4vw,28px);letter-spacing:.12em;color:var(--saffron);-webkit-text-stroke:1px var(--ink)}
 .hello{display:flex;align-items:center;gap:22px;margin-bottom:24px}
-.face{flex-shrink:0;width:116px;border:var(--b);box-shadow:var(--sh-s);transform:rotate(-3deg);background:var(--paper)}
-.face img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 30%}
+.face{flex-shrink:0;width:132px;border:var(--b);box-shadow:var(--sh-s);transform:rotate(-3deg);background:radial-gradient(rgba(18,18,18,.22) 1.2px,transparent 1.6px) 0 0/8px 8px,var(--saffron);overflow:hidden}
+.face img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 0;transform:scale(1.08);transform-origin:50% 0}
 .bubble{position:relative;display:inline-block;padding:10px 18px;border:var(--b);border-radius:24px;background:var(--paper);font-family:var(--fh);font-size:21px;line-height:1.2}
 .bubble::after{content:"";position:absolute;left:-12px;top:50%;width:20px;height:20px;margin-top:-10px;background:var(--paper);border-left:var(--b);border-bottom:var(--b);transform:rotate(45deg) skew(-10deg,-10deg)}
 h1{font-family:var(--fd);font-weight:900;line-height:.98;font-size:clamp(20px,2.4vw,26px);font-stretch:110%}
@@ -146,10 +146,11 @@ h1{font-family:var(--fd);font-weight:900;line-height:.98;font-size:clamp(20px,2.
 .panel-stats small.tag{position:absolute;top:10px;right:14px;font-family:var(--fm);font-size:11px;color:var(--muted)}
 
 /* ---------- Carnet de bord ---------- */
-.journal{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);border:var(--b);box-shadow:var(--sh);background:var(--paper)}
+.journal{transform:perspective(1400px) rotateX(2deg) rotateY(-2deg);box-shadow:6px 6px 0 var(--ink),12px 12px 0 var(--saffron),18px 18px 0 var(--ink);transition:transform .5s,box-shadow .5s;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);border:var(--b);background:var(--paper)}
 .journal-text{padding:clamp(22px,4vw,40px);background:repeating-linear-gradient(var(--paper) 0 31px,#e7e1d2 31px 32px)}
 .journal-text p{color:var(--ink-2);margin-bottom:16px;line-height:2}
-.journal-text p:first-child{font-weight:600;font-size:clamp(17.5px,1.8vw,19px);color:var(--ink)}
+.journal:hover{transform:none;box-shadow:4px 4px 0 var(--ink),8px 8px 0 var(--saffron),12px 12px 0 var(--ink)}
+.journal-text p:first-child{font-family:var(--fd);font-weight:800;font-size:clamp(19px,2vw,22px);line-height:1.55;color:var(--ink);text-shadow:2px 2px 0 rgba(255,122,26,.45)}
 .journal-side{padding:clamp(22px,4vw,36px);border-left:var(--b);background:var(--paper-2)}
 .stickers{display:grid;grid-template-columns:1fr 1fr;gap:14px;list-style:none;margin-top:16px}
 .stickers li{display:flex;flex-direction:column;align-items:center;gap:8px;padding:16px 8px;border:var(--b);border-radius:14px;background:var(--paper);box-shadow:var(--sh-s);font-weight:700;font-size:14.5px;text-align:center}
@@ -311,7 +312,8 @@ html.js .reveal.in{opacity:1;transform:none}
   .gallery{grid-template-columns:1fr}
   .gallery figure.large,.gallery figure.fav{grid-column:auto;grid-row:auto}
   .gallery{grid-auto-rows:280px}
-  .face{width:84px}
+  .face{width:96px}
+  .journal{transform:none;box-shadow:5px 5px 0 var(--ink),10px 10px 0 var(--saffron)}
   .hello{gap:16px}
   .bubble{font-size:18px}
   .route{padding-left:0}
