@@ -84,8 +84,8 @@ h2{font-family:var(--fd);font-weight:900;font-stretch:115%;font-size:clamp(30px,
 .bubble::after{content:"";position:absolute;left:-12px;top:50%;width:20px;height:20px;margin-top:-10px;background:var(--paper);border-left:var(--b);border-bottom:var(--b);transform:rotate(45deg) skew(-10deg,-10deg)}
 h1{font-family:var(--fd);font-weight:900;line-height:.98;font-size:clamp(20px,2.4vw,26px);font-stretch:110%}
 .role{display:block;margin-top:6px;font-size:clamp(44px,6.6vw,84px);font-stretch:125%;letter-spacing:-.02em;color:var(--ink);text-shadow:4px 4px 0 var(--saffron)}
-.lead{position:relative;max-width:600px;margin:24px 0 20px;padding:16px 20px 16px 22px;font-size:clamp(16.5px,1.6vw,18.5px);font-weight:600;line-height:1.55;color:var(--ink);background:#fff;border:var(--b);border-left:8px solid var(--saffron);box-shadow:5px 5px 0 var(--ink)}
-.lead::before{content:"";position:absolute;top:-2px;right:-2px;width:22px;height:22px;background:linear-gradient(225deg,var(--paper) 50%,var(--saffron) 50%);border-left:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.lead{max-width:620px;margin:24px 0 20px;font-size:clamp(18px,1.9vw,21px);font-weight:500;line-height:1.6;color:var(--ink)}
+.lead mark{background:linear-gradient(transparent 55%,rgba(255,122,26,.45) 55%,rgba(255,122,26,.45) 92%,transparent 92%);color:inherit;font-weight:700;padding:0 2px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .pill{display:inline-flex;align-items:center;gap:10px;padding:6px 14px;border:2px solid var(--ink);border-radius:999px;background:var(--peacock-2);font-weight:600;font-size:14px;margin-bottom:24px}
 .dot{width:9px;height:9px;border-radius:50%;background:var(--peacock);box-shadow:0 0 0 0 rgba(11,110,105,.6);animation:pulse 2s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 9px rgba(11,110,105,0)}100%{box-shadow:0 0 0 0 rgba(11,110,105,0)}}

@@ -93,7 +93,7 @@
     document.documentElement.lang = lang;
     const full = `${P.prenom} ${P.nom}`;
     document.title = `${full} · ${u("title")}`;
-    $$("[data-bind]").forEach(el => { const k = el.dataset.bind; el.textContent = k === "nomComplet" ? full : t(P[k]); });
+    $$("[data-bind]").forEach(el => { const k = el.dataset.bind; if (k === "intro") { el.innerHTML = esc(t(P[k])).replace(/\*\*(.+?)\*\*/g, "<mark>$1</mark>"); return; } el.textContent = k === "nomComplet" ? full : t(P[k]); });
     $$("[data-i18n]").forEach(el => el.textContent = u(el.dataset.i18n));
     $$(".lang button").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lang));
     $$('[data-link="github"]').forEach(a => a.href = P.liens.github);

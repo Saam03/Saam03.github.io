@@ -11,8 +11,8 @@ window.PROFIL = {
   photo: "assets/img/portrait",
 
   intro: {
-    fr: "Je viens de terminer mon Master Data Engineer à l'ENSITECH, après deux ans d'alternance chez Plasseraud IP. Là-bas, j'ai surtout travaillé sur des flux Talend, du SQL, de la qualité de données et des tableaux de bord Power BI. Je cherche maintenant un CDI en Île-de-France.",
-    en: "I've just finished my Master's in Data Engineering at ENSITECH, after two years as a work-study Data Engineer at Plasseraud IP. There I mostly worked on Talend flows, SQL, data quality and Power BI dashboards. I'm now looking for a permanent role in the Paris area."
+    fr: "Je viens de terminer mon **Master Data Engineer** à l'ENSITECH, après **deux ans d'alternance** chez Plasseraud IP. Là-bas, j'ai surtout travaillé sur des **flux Talend**, du **SQL**, de la **qualité de données** et des **tableaux de bord Power BI**. Je cherche maintenant **un CDI en Île-de-France**.",
+    en: "I've just finished my **Master's in Data Engineering** at ENSITECH, after **two years** as a work-study Data Engineer at Plasseraud IP. There I mostly worked on **Talend flows**, **SQL**, **data quality** and **Power BI dashboards**. I'm now looking for **a permanent role in the Paris area**."
   },
   disponibilite: {
     fr: "Disponible tout de suite",
