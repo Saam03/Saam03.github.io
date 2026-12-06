@@ -30,6 +30,14 @@ window.PROFIL = {
     ]
   },
 
+  // Tes passions (petites vignettes dans le carnet de bord)
+  passions: [
+    { icone: "plane", label: { fr: "Voyages", en: "Travel" } },
+    { icone: "manga", label: { fr: "Manga", en: "Manga" } },
+    { icone: "ball", label: { fr: "Football", en: "Football" } },
+    { icone: "india", label: { fr: "L'Inde", en: "India" } }
+  ],
+
   // Photos de la section « En dehors du travail » (sans extension : .webp et .jpg existent)
   photos: [
     { src: "assets/img/thanjavur-temple", large: false,
