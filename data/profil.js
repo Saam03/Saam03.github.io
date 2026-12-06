@@ -92,23 +92,6 @@ window.PROFIL = {
      code  : 3 lettres affichées comme un code d'aéroport
      debut : "AAAA-MM", sert à trier les escales */
   experiences: [
-    { periode: { fr: "Mars – juin 2026", en: "Mar – Jun 2026" },
-      code: "GOT", debut: "2026-03",
-      titre: { fr: "Consultant données (CDD temps partiel)", en: "Data Consultant (part-time)" },
-      lieu: "Guild Open Tech · Paris (hybride)",
-      points: {
-        fr: ["Web scraping de données sur les athlètes olympiques (BeautifulSoup, Requests)",
-             "Analyse et visualisation en Python et Plotly : classements, cartes, top médaillés par genre",
-             "Analyse statistique de la qualité des vins en R (ACP, K-means, régression logistique ordinale)",
-             "Dashboard Power BI e-commerce multi-pages : ventes, rentabilité clients, impact des promotions, Pareto",
-             "Développement et déploiement d'un site communautaire (forum) avec authentification"],
-        en: ["Web scraping of Olympic athlete data (BeautifulSoup, Requests)",
-             "Analysis and visualisation with Python and Plotly: rankings, maps, top medallists by gender",
-             "Statistical analysis of wine quality in R (PCA, K-means, ordinal logistic regression)",
-             "Multi-page e-commerce Power BI dashboard: sales, customer profitability, promotion impact, Pareto",
-             "Built and deployed a community website (forum) with authentication"]
-      },
-      stack: ["Python", "Plotly", "BeautifulSoup", "R", "Power BI", "Web"] },
     { periode: { fr: "Oct. 2024 – sept. 2026", en: "Oct 2024 – Sep 2026" },
       code: "PIP", debut: "2024-10",
       titre: { fr: "Alternant Data Engineer", en: "Data Engineer (work-study)" },
