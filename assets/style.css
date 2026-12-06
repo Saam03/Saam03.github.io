@@ -157,10 +157,14 @@ h1{font-family:var(--fd);font-weight:900;line-height:.98;font-size:clamp(20px,2.
 .stickers svg{width:40px;height:40px;stroke-width:1.8}
 .stickers li:nth-child(1) svg{color:var(--peacock)}.stickers li:nth-child(2) svg{color:var(--stamp)}.stickers li:nth-child(3) svg{color:var(--ink)}.stickers li:nth-child(4) svg{color:var(--saffron)}
 
-.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:340px;gap:18px}
 .gallery figure{position:relative;margin:0;border:var(--b);box-shadow:var(--sh);background:var(--ink);overflow:hidden}
 .gallery figure.large{grid-column:span 2}
-.gallery img{display:block;width:100%;height:340px;object-fit:cover}
+.gallery figure.fav{grid-column:span 2;grid-row:span 2}
+.gallery figure.fav img{object-position:50% 15%}
+.fav-tag{position:absolute;top:10px;left:10px;padding:3px 10px;background:var(--ink);color:var(--saffron);font-family:var(--fh);font-size:17px;transform:rotate(-3deg)}
+.gallery picture{display:block;height:100%}
+.gallery img{display:block;width:100%;height:100%;object-fit:cover}
 .gallery figcaption{position:absolute;left:10px;bottom:10px;max-width:calc(100% - 20px);padding:5px 10px;background:var(--paper);border:2px solid var(--ink);font-size:13.5px;font-weight:600;line-height:1.35}
 .gallery figure:nth-child(2) figcaption,.gallery figure:nth-child(5) figcaption{background:var(--saffron)}
 
@@ -305,8 +309,8 @@ html.js .reveal.in{opacity:1;transform:none}
   .board{font-size:11.5px}
   .stickers{grid-template-columns:1fr 1fr}
   .gallery{grid-template-columns:1fr}
-  .gallery figure.large{grid-column:auto}
-  .gallery img{height:260px}
+  .gallery figure.large,.gallery figure.fav{grid-column:auto;grid-row:auto}
+  .gallery{grid-auto-rows:280px}
   .face{width:84px}
   .hello{gap:16px}
   .bubble{font-size:18px}

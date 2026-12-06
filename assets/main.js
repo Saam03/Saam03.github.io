@@ -12,7 +12,7 @@
       "t.pass": "Carte d'embarquement", "t.passenger": "Passager", "t.from": "Données brutes", "t.to": "Décisions",
       "t.flight": "Vol", "t.gate": "Porte", "t.seat": "Siège", "t.board": "Embarquement", "t.now": "Immédiat", "t.admit": "Embarquement prioritaire",
       "s.exp": "2024 → 2026", "s.dq": "Anomalies", "s.before": "avant", "s.after": "après", "s.dash": "pour la direction",
-      "about.passions": "Ce qui me plaît", "gal.title": "Quelques escales en photos",
+      "about.passions": "Ce qui me plaît", "gal.title": "Quelques escales en photos", "gal.fav": "Ma préférée",
       "route.intro": "Ma carrière, exécutée comme un pipeline : chaque escale est une étape réussie.",
       "r.work": "Expérience", "r.edu": "Formation", "r.ok": "✓ succès", "r.q": "◷ en attente",
       "r.nextT": "Prochaine escale\u00a0: votre équipe", "r.nextP": "Diplômé et disponible immédiatement pour un CDI en Data Engineering.",
@@ -35,7 +35,7 @@
       "t.pass": "Boarding pass", "t.passenger": "Passenger", "t.from": "Raw data", "t.to": "Decisions",
       "t.flight": "Flight", "t.gate": "Gate", "t.seat": "Seat", "t.board": "Boarding", "t.now": "Now", "t.admit": "Priority boarding",
       "s.exp": "2024 → 2026", "s.dq": "Anomalies", "s.before": "before", "s.after": "after", "s.dash": "for leadership",
-      "about.passions": "What I enjoy", "gal.title": "A few stopovers in pictures",
+      "about.passions": "What I enjoy", "gal.title": "A few stopovers in pictures", "gal.fav": "My favourite",
       "route.intro": "My career, run like a pipeline: every stopover is a successful step.",
       "r.work": "Experience", "r.edu": "Education", "r.ok": "✓ success", "r.q": "◷ queued",
       "r.nextT": "Next stop: your team", "r.nextP": "Graduated and available now for a full-time Data Engineering role.",
@@ -118,7 +118,7 @@
     $("#passions").innerHTML = (P.passions || []).map(p => `<li>${svg(ICONS[p.icone] || ICONS.plane)}${esc(t(p.label))}</li>`).join("");
 
     $("#gallery").innerHTML = (P.photos || []).map(ph => `
-      <figure class="reveal${ph.large ? " large" : ""}">
+      <figure class="reveal${ph.large ? " large" : ""}${ph.prefere ? " fav" : ""}">${ph.prefere ? `<span class="fav-tag">${esc(u("gal.fav"))}</span>` : ""}
         <picture><source srcset="${esc(ph.src)}.webp" type="image/webp"><img src="${esc(ph.src)}.jpg" alt="${esc(t(ph.legende))}" loading="lazy"></picture>
         <figcaption>${esc(t(ph.legende))}</figcaption>
       </figure>`).join("");

@@ -22,11 +22,11 @@ window.PROFIL = {
   aPropos: {
     fr: [
       "Ce qui me plaît dans la data, c'est le moment où des données en désordre deviennent fiables et que quelqu'un peut enfin s'en servir pour décider. Chez Plasseraud IP, j'ai par exemple mis en place des contrôles de qualité sur une base de brevets de plusieurs millions de lignes : le nombre d'anomalies a baissé de 98 %.",
-      "En dehors du travail, j'aime voyager, notamment en Inde. Je suis aussi fan de mangas et de foot."
+      "En dehors du travail, j'aime voyager, notamment en Inde et au Japon. Je suis aussi fan de mangas et de foot."
     ],
     en: [
       "What I like about data is the moment when messy data becomes reliable and someone can finally use it to make a decision. At Plasseraud IP, for example, I set up quality checks on a patent database of several million rows, which cut anomalies by 98%.",
-      "Outside work, I love travelling, especially in India. I'm also a big fan of manga and football."
+      "Outside work, I love travelling, especially in India and Japan. I'm also a big fan of manga and football."
     ]
   },
 
@@ -38,18 +38,18 @@ window.PROFIL = {
     { icone: "india", label: { fr: "L'Inde", en: "India" } }
   ],
 
-  // Photos de la section « En dehors du travail » (sans extension : .webp et .jpg existent)
+  // Photos de la section « En dehors du travail » (sans extension : .webp et .jpg existent). prefere: true = grande case ; large: true = case large
   photos: [
-    { src: "assets/img/thanjavur-temple", large: false,
+    { src: "assets/img/kinkakuji", prefere: true,
+      legende: { fr: "Kinkaku-ji, le Pavillon d'or, Kyoto", en: "Kinkaku-ji, the Golden Pavilion, Kyoto" } },
+    { src: "assets/img/nijo-karamon",
+      legende: { fr: "Porte Karamon, château de Nijō, Kyoto", en: "Karamon Gate, Nijō Castle, Kyoto" } },
+    { src: "assets/img/thanjavur-temple",
       legende: { fr: "Temple de Brihadeeswarar, Thanjavur", en: "Brihadeeswarar Temple, Thanjavur" } },
-    { src: "assets/img/gopuram-nuit", large: false,
+    { src: "assets/img/gopuram-nuit",
       legende: { fr: "Un gopuram illuminé, en Inde", en: "A lit-up gopuram in India" } },
-    { src: "assets/img/thanjavur-porte", large: false,
-      legende: { fr: "L'entrée du temple, Thanjavur", en: "The temple gate, Thanjavur" } },
     { src: "assets/img/camp-nou", large: true,
-      legende: { fr: "Camp Nou, Barça – Newcastle en Ligue des champions", en: "Camp Nou, Barça vs Newcastle in the Champions League" } },
-    { src: "assets/img/gopuram-detail", large: false,
-      legende: { fr: "Les sculptures d'un gopuram", en: "Gopuram carvings" } }
+      legende: { fr: "Camp Nou, Barça – Newcastle en Ligue des champions", en: "Camp Nou, Barça vs Newcastle in the Champions League" } }
   ],
 
   chiffres: [
