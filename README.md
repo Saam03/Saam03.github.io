@@ -1,6 +1,6 @@
 # Portfolio de Cyril Soupramaniane
 
-Site statique (HTML, CSS, JavaScript, sans dépendance ni build), bilingue FR / EN, responsive, thème sombre / clair.
+Site statique (HTML, CSS, JavaScript, sans dépendance ni build), bilingue FR / EN et responsive. En ligne sur https://saam03.github.io
 
 ## Ajouter une certification
 
@@ -27,8 +27,9 @@ window.CERTIFICATIONS = [
 
 | Fichier | Contenu |
 |---|---|
-| `data/profil.js` | Nom, accroche, à propos, compétences, parcours, liens (LinkedIn, e-mail, CV) |
-| `data/projets.js` | Projets affichés (`vedette: true` pour les mettre en avant) |
+| `data/profil.js` | Présentation, à propos, expériences, formation, compétences, langues, photos, liens (LinkedIn, e-mail, CV) |
+| `data/projets.js` | Projets affichés (`vedette: true` pour les placer en premier) |
+| `assets/img/` | Photos (chaque photo existe en `.webp` et `.jpg`) |
 | `assets/style.css` | Couleurs et mise en page (variables en haut du fichier) |
 
 Chaque texte s'écrit en deux langues : `{ fr: "...", en: "..." }`.

@@ -7,44 +7,47 @@
 window.PROFIL = {
   prenom: "Cyril",
   nom: "Soupramaniane",
-  sousTitres: {
-    fr: ["Data Engineer", "Analytics Engineer", "Data Analyst"],
-    en: ["Data Engineer", "Analytics Engineer", "Data Analyst"]
-  },
-  accroche: {
-    fr: "Data Engineer diplômé, avec deux ans d'alternance en entreprise : ETL/ELT, SQL, pipelines et qualité de données, jusqu'aux tableaux de bord pour la direction. À l'aise aussi bien sur la technique que sur la restitution métier.",
-    en: "Graduate Data Engineer with two years of work-study experience in industry: ETL/ELT, SQL, pipelines and data quality, all the way to executive dashboards. Equally comfortable with the technical side and with presenting results to the business."
-  },
-  // Tes passions, affichées dans le carnet de bord
-  passions: [
-    { icone: "plane", label: { fr: "Voyages", en: "Travel" } },
-    { icone: "manga", label: { fr: "Manga", en: "Manga" } },
-    { icone: "ball", label: { fr: "Football", en: "Football" } },
-    { icone: "india", label: { fr: "L'Inde et ses cultures", en: "India & its cultures" } }
-  ],
+  titre: "Data Engineer",
+  photo: "assets/img/portrait",
 
+  intro: {
+    fr: "Je viens de terminer mon Master Data Engineer à l'ENSITECH, après deux ans d'alternance chez Plasseraud IP. Là-bas, j'ai surtout travaillé sur des flux Talend, du SQL, de la qualité de données et des tableaux de bord Power BI. Je cherche maintenant un CDI en Île-de-France.",
+    en: "I've just finished my Master's in Data Engineering at ENSITECH, after two years as a work-study Data Engineer at Plasseraud IP. There I mostly worked on Talend flows, SQL, data quality and Power BI dashboards. I'm now looking for a permanent role in the Paris area."
+  },
   disponibilite: {
-    fr: "Disponible immédiatement · CDI en Data Engineering · Île-de-France",
-    en: "Available now · Full-time Data Engineering role · Paris area"
+    fr: "Disponible tout de suite",
+    en: "Available now"
   },
 
   aPropos: {
     fr: [
-      "Diplômé d'un Master Data Engineer (ENSITECH) après un BUT Informatique, j'ai passé deux ans en alternance chez Plasseraud IP à construire des flux de données qui tournent en production.",
-      "Concrètement : une dizaine de jobs Talend sur des millions de lignes (PostgreSQL, Oracle, MSSQL, Snowflake), des intégrations d'API SOAP et REST, des contrôles de Data Quality qui ont réduit de 98 % les anomalies, et des tableaux de bord Power BI pour le comité de direction.",
-      "Disponible immédiatement, je cherche un CDI pour contribuer à des projets data ambitieux et durables. En dehors du travail : voyages, manga, football et une vraie passion pour l'Inde."
+      "Ce qui me plaît dans la data, c'est le moment où des données en désordre deviennent fiables et que quelqu'un peut enfin s'en servir pour décider. Chez Plasseraud IP, j'ai par exemple mis en place des contrôles de qualité sur une base de brevets de plusieurs millions de lignes : le nombre d'anomalies a baissé de 98 %.",
+      "En dehors du travail, j'aime voyager, notamment en Inde. Je suis aussi fan de mangas et de foot."
     ],
     en: [
-      "I hold a Master's in Data Engineering (ENSITECH) and a Bachelor's in Computer Science, and spent two years as a work-study Data Engineer at Plasseraud IP building data flows that run in production.",
-      "In practice: around ten Talend jobs on millions of rows (PostgreSQL, Oracle, MSSQL, Snowflake), SOAP and REST API integrations, Data Quality checks that cut anomalies by 98%, and Power BI dashboards for the executive committee.",
-      "Available now, I'm looking for a permanent role to contribute to ambitious, long-lasting data projects. Outside work: travel, manga, football and a real passion for India."
+      "What I like about data is the moment when messy data becomes reliable and someone can finally use it to make a decision. At Plasseraud IP, for example, I set up quality checks on a patent database of several million rows, which cut anomalies by 98%.",
+      "Outside work, I love travelling, especially in India. I'm also a big fan of manga and football."
     ]
   },
 
+  // Photos de la section « En dehors du travail » (sans extension : .webp et .jpg existent)
+  photos: [
+    { src: "assets/img/thanjavur-temple", large: false,
+      legende: { fr: "Temple de Brihadeeswarar, Thanjavur", en: "Brihadeeswarar Temple, Thanjavur" } },
+    { src: "assets/img/gopuram-nuit", large: false,
+      legende: { fr: "Un gopuram illuminé, en Inde", en: "A lit-up gopuram in India" } },
+    { src: "assets/img/thanjavur-porte", large: false,
+      legende: { fr: "L'entrée du temple, Thanjavur", en: "The temple gate, Thanjavur" } },
+    { src: "assets/img/camp-nou", large: true,
+      legende: { fr: "Camp Nou, Barça – Newcastle en Ligue des champions", en: "Camp Nou, Barça vs Newcastle in the Champions League" } },
+    { src: "assets/img/gopuram-detail", large: false,
+      legende: { fr: "Les sculptures d'un gopuram", en: "Gopuram carvings" } }
+  ],
+
   chiffres: [
-    { valeur: "2 ans", label: { fr: "d'alternance Data Engineer", en: "as a work-study Data Engineer" } },
-    { valeur: "−98 %", label: { fr: "d'anomalies sur des millions de lignes", en: "anomalies on millions of rows" } },
-    { valeur: "10+", label: { fr: "dashboards Power BI pour la direction", en: "Power BI dashboards for leadership" } }
+    { valeur: "2 ans", label: { fr: "d'alternance en Data Engineering", en: "work-study in Data Engineering" } },
+    { valeur: "−98 %", label: { fr: "d'anomalies sur une base de brevets", en: "anomalies on a patent database" } },
+    { valeur: "10+", label: { fr: "tableaux de bord Power BI livrés", en: "Power BI dashboards delivered" } }
   ],
 
   // Laisse une valeur vide ("") pour masquer le lien correspondant.
