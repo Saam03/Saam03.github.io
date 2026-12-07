@@ -54,6 +54,13 @@
   };
 
   const store = { get: k => { try { return localStorage.getItem(k) } catch { return null } }, set: (k, v) => { try { localStorage.setItem(k, v) } catch {} } };
+  const themeBtn = document.getElementById("theme-btn");
+  const syncTheme = () => themeBtn && themeBtn.setAttribute("aria-pressed", String(document.documentElement.dataset.theme === "dark"));
+  syncTheme();
+  themeBtn?.addEventListener("click", () => {
+    const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    document.documentElement.dataset.theme = next; store.set("theme", next); syncTheme();
+  });
   let lang = store.get("lang") || ((navigator.language || "fr").toLowerCase().startsWith("fr") ? "fr" : "en");
   const t = v => (v && typeof v === "object" && !Array.isArray(v)) ? (v[lang] ?? v.fr ?? "") : v;
   const u = k => UI[lang][k] ?? UI.fr[k] ?? k;
