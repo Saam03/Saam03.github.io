@@ -105,7 +105,7 @@
     $$(".lang button").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lang));
     $$('[data-link="github"]').forEach(a => a.href = P.liens.github);
     $("#t-name").textContent = `${P.nom.toUpperCase()} / ${P.prenom.toUpperCase()}`;
-    if (P.liens.cv) { $("#cv-btn").href = P.liens.cv; $("#cv-btn").hidden = false; }
+    if (P.liens.cv) { $("#cv-btn").href = t(P.liens.cv); $("#cv-btn").hidden = false; }
 
     /* Tableau des départs : un flux de données, comme un vol */
     const flights = [["DE101", "Talend → Snowflake", "ok"], ["DE204", "SQL Server → Power BI", "ok"], ["DE307", "API REST → Data Lake", "ok"], ["DE410", lang === "fr" ? "Cyril → votre équipe" : "Cyril → your team", "go"]];
@@ -212,7 +212,7 @@
     if (L.email) cl.push(`<a class="btn" href="mailto:${esc(L.email)}">${MAIL}${esc(u("c.mail"))}</a>`);
     if (L.linkedin) cl.push(`<a class="btn" href="${esc(L.linkedin)}" target="_blank" rel="noopener">${IN}LinkedIn</a>`);
     if (L.github) cl.push(`<a class="btn" href="${esc(L.github)}" target="_blank" rel="noopener">${GH}GitHub</a>`);
-    if (L.cv) cl.push(`<a class="btn" href="${esc(L.cv)}" download>${DL}CV</a>`);
+    if (L.cv) cl.push(`<a class="btn" href="${esc(t(L.cv))}" download>${DL}CV</a>`);
     $("#contact-links").innerHTML = cl.join("");
     $("#c-mail").textContent = L.email || "";
     $("#year").textContent = new Date().getFullYear();

@@ -63,7 +63,7 @@ window.PROFIL = {
     github: "https://github.com/Saam03",
     linkedin: "https://www.linkedin.com/in/cyril-soupramaniane-6a173321b/",
     email: "soupramanianecyrilcontact@gmail.com",
-    cv: "assets/CV-Cyril-Soupramaniane-Data-Engineer.pdf"
+    cv: { fr: "assets/CV-Cyril-Soupramaniane-Data-Engineer.pdf", en: "assets/Resume-Cyril-Soupramaniane-Data-Engineer.pdf" }
   },
 
   competences: [
